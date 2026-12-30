@@ -28,14 +28,6 @@ npm run build
 npm run preview
 ```
 
-## Deploy to GitHub Pages (Automated)
-This repo includes `.github/workflows/deploy.yml` and `base: './'` in `vite.config.ts`.
-
-1. Push the project to the `main` branch of your GitHub repository.
-2. Open **Settings → Pages → Build and deployment**.
-3. Set **Source** to **GitHub Actions**.
-4. Push any change (or trigger `workflow_dispatch`) to publish your live demo automatically.
-
 ## Model Summary
 - Escalator speed: `0.75 m/s` (`112.5 steps/min` at `0.40 m` step depth)
 - Walking speed bonus: `+0.50 m/s` (effective `1.25 m/s`)
