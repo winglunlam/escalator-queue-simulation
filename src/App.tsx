@@ -12,7 +12,7 @@ import { ChartMetric, PresetConfig, PresetKey } from './types';
 
 export default function App() {
   const defaultPreset = PRESETS[0];
-  const [lang, setLang] = useState<Lang>('zh');
+  const [lang, setLang] = useState<Lang>('en');
   const [running, setRunning] = useState(true);
   const [speed, setSpeed] = useState(1);
   const [arrivalRate, setArrivalRate] = useState(defaultPreset.arrivalRate);
